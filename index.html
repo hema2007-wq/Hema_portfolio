@@ -3,279 +3,261 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hemashree - Agentic AI Systems</title>
+    <title>A BOTREE - Automation Studio</title>
     <meta
       name="description"
-      content="CS student and AI systems engineer building agentic pipelines that analyze, decide, and act."
+      content="A BOTREE builds premium workflow automation, WhatsApp bots, web apps, dashboards, LLM systems, RAG assistants, and human-connected chatbots for startups and client teams."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="scroll-progress" id="scroll-progress"></div>
     <div class="cursor-dot" id="cursor-dot"></div>
     <div class="cursor-ring" id="cursor-ring"></div>
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
-    <div class="ambient ambient-three"></div>
 
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Hemashree home">
-        <span class="brand-mark">H</span>
-        <span>Hemashree</span>
+      <a class="brand" href="#top" aria-label="A BOTREE home">
+        <img class="brand-logo" src="assets/botree-logo.svg" alt="A BOTREE" />
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#about">about</a>
-        <a href="#work">work</a>
-        <a href="#skills">skills</a>
-        <a href="#education">education</a>
-        <a href="#contact">contact</a>
-        <button id="theme-toggle" type="button">pulse:on</button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#team">Team</a>
       </nav>
+      <a class="nav-cta" href="https://wa.me/918903292336" target="_blank" rel="noreferrer">Start a project</a>
     </header>
 
     <main>
-      <section id="top" class="hero section">
-        <div class="status-line">
-          <span><i></i> system.online</span>
-          <span><strong id="utc-clock">00:00:00</strong> IST <em>Chennai, India</em></span>
+      <section id="top" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">BOTREE / AI automation studio</p>
+          <h1>Bots that work. Systems that grow.</h1>
+          <p>
+            BOTREE turns messy business workflows into clean automation systems: WhatsApp bots,
+            dashboards, web apps, LLM workflows, RAG assistants, and customer support bots that
+            connect to real people when conversations need a human touch.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://wa.me/918903292336" target="_blank" rel="noreferrer">Talk on WhatsApp</a>
+            <a class="button secondary" href="#projects">See projects</a>
+          </div>
+          <div class="trust-row">
+            <span>Workflow automation</span>
+            <span>Human handoff bots</span>
+            <span>LLM + RAG systems</span>
+          </div>
         </div>
 
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="prompt">$ whoami</p>
-            <h1>
-              Hemashree.<br />
-              <span id="typed-heading">I build intelligent systems.</span>
-            </h1>
-            <p class="hero-text">
-              Computer Science Student - AI Systems Engineer. I build agentic pipelines
-              that move beyond static models - into systems that
-              <code>analyze, decide, and act.</code>
-            </p>
-            <div class="hero-actions">
-              <a class="button primary ripple" href="#work">view work down</a>
-              <a class="button ghost" href="mailto:hemashree280307@gmail.com">mail hemashree280307@gmail.com</a>
-            </div>
-            <p class="meta">Chennai, India <span>-</span> <strong>open to opportunities</strong></p>
-            <div class="chips toolkit-strip">
-              <span data-tip="Autonomous workflows">Agentic AI</span>
-              <span data-tip="Coordinated AI agents">Multi-Agent Systems</span>
-              <span data-tip="Cost and cloud insights">Cloud Intelligence</span>
-              <span data-tip="Explainable AI">XAI</span>
-              <span data-tip="Primary build language">Python</span>
+        <div class="product-visual" aria-label="BOTREE automation dashboard preview">
+          <div class="visual-card top-card">
+            <span class="status-dot"></span>
+            <div>
+              <strong>Live automation health</strong>
+              <p>23 workflows running</p>
             </div>
           </div>
-
-          <aside class="terminal" aria-label="Interactive terminal mockup">
-            <div class="terminal-top">
-              <div class="window-dots"><span></span><span></span><span></span></div>
-              <span>hemashree@agentic-ai - zsh</span>
-              <small>theme: matrix</small>
+          <div class="dashboard-card">
+            <div class="dashboard-head">
+              <span>BOTREE OS</span>
+              <strong>96%</strong>
             </div>
-            <div class="terminal-body" id="terminal-output">
-              <p class="dim">booting agentic workspace...</p>
-              <p><span class="green">OK</span> loaded profile: Hemashree</p>
-              <p><span class="green">OK</span> mounted modules: AI, cloud, XAI, systems</p>
-              <p class="yellow">$ cat mission.txt</p>
-              <p>Build autonomous systems that understand context, choose useful actions, and explain their decisions.</p>
-              <p class="cyan">$ ls projects</p>
-              <pre>cloud-cost-optimizer/
-flight-anomaly-detector/
-multi-agent-workflows/</pre>
+            <div class="metric-grid">
+              <div><small>Leads captured</small><strong>412</strong></div>
+              <div><small>Tasks saved</small><strong>1.8k</strong></div>
+              <div><small>Bot replies</small><strong>7.2k</strong></div>
+              <div><small>Human handoffs</small><strong>48</strong></div>
             </div>
-            <form class="terminal-input" id="terminal-form">
-              <span class="yellow">hemashree@agentic-ai</span><span class="dim">:</span><span class="cyan">~</span><span class="dim">$</span>
-              <input id="terminal-command" placeholder="type /help" autocomplete="off" />
-            </form>
-            <div class="terminal-hint">try: <button>/help</button>, <button>/work</button>, <button>/themes matrix</button></div>
-          </aside>
-        </div>
-      </section>
-
-      <section id="about" class="section">
-        <div class="section-head"><span>01</span><strong>/about</strong><em>WHO</em></div>
-        <div class="about-grid">
-          <div class="prose">
-            <h2>building agentic AI systems that <strong>think, decide, and act.</strong></h2>
-            <p>I am a Computer Science student focused on building Agentic AI systems that can independently analyze, decide, and act in real-world scenarios.</p>
-            <p>My work combines Artificial Intelligence, cloud computing, and system design to create intelligent pipelines that move beyond static models into autonomous decision-making systems.</p>
-            <p>I am particularly interested in designing multi-agent workflows for predictive analytics, anomaly detection, and optimization problems.</p>
-            <blockquote><span>&gt;</span> Complexity is fine. Confusion is the problem.</blockquote>
+            <div class="flow-lines">
+              <span style="--w: 88%"></span>
+              <span style="--w: 64%"></span>
+              <span style="--w: 76%"></span>
+            </div>
           </div>
-          <div class="capability-grid">
-            <article><small>// research</small><p>- Machine Learning</p><p>- Predictive Analytics</p><p>- Anomaly Detection</p></article>
-            <article><small>// cloud</small><p>- AWS Integration</p><p>- Azure Integration</p><p>- Distributed Systems</p></article>
-            <article><small>// build</small><p>- Multi-Agent Architectures</p><p>- Real-time Pipelines</p><p>- Decision Systems</p></article>
-            <article><small>// ship</small><p>- Python / JavaScript</p><p>- API Development</p><p>- CLI Tools</p></article>
+          <div class="visual-card bottom-card">
+            <strong>WhatsApp lead qualified</strong>
+            <p>Assigned to a real person in 12 seconds</p>
           </div>
         </div>
       </section>
 
-      <section id="work" class="section">
-        <div class="section-head"><span>02</span><strong>/work</strong><em>PROJECTS</em></div>
-        <h2 class="section-title">Selected Work</h2>
-        <div class="work-list">
-          <article class="project-card expandable">
-            <small><strong>[2025]</strong> - 01</small>
-            <h3>Cloud Cost Optimization System</h3>
-            <p class="accent">AI-driven cost intelligence across AWS & Azure</p>
-            <p>Built an AI-based system that analyzes cloud resource usage across AWS and Azure to identify cost inefficiencies and provide optimization recommendations.</p>
-            <ul>
-              <li>OK Multi-cloud usage analysis across services</li>
-              <li>OK Predictive models for consumption forecasting</li>
-              <li>OK Actionable savings recommendations per resource</li>
-            </ul>
-            <div class="chips"><span>Python</span><span>AWS</span><span>Azure</span><span>ML</span><span>Boto3</span></div>
-            <div class="project-extra">
-              <p>Focus: FinOps intelligence, forecasting, and practical cloud recommendations.</p>
-              <a href="#contact">discuss this project</a>
+      <section class="stats-band reveal-group" aria-label="BOTREE highlights">
+        <article>
+          <strong data-count="2">0</strong>
+          <span>Automation engineers</span>
+        </article>
+        <article>
+          <strong data-count="6" data-suffix="+">0</strong>
+          <span>System types we build</span>
+        </article>
+        <article>
+          <strong data-count="24" data-suffix="h">0</strong>
+          <span>Fast project response</span>
+        </article>
+      </section>
+
+      <section class="motion-strip" aria-label="BOTREE capabilities loop">
+        <div class="marquee-track">
+          <span>AI Agents</span>
+          <span>Automation</span>
+          <span>WhatsApp Bots</span>
+          <span>LLM Workflows</span>
+          <span>RAG Assistants</span>
+          <span>Dashboards</span>
+          <span>Human Handoff</span>
+          <span>Web Apps</span>
+          <span>AI Agents</span>
+          <span>Automation</span>
+          <span>WhatsApp Bots</span>
+          <span>LLM Workflows</span>
+          <span>RAG Assistants</span>
+          <span>Dashboards</span>
+          <span>Human Handoff</span>
+          <span>Web Apps</span>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="section-kicker">What we build</div>
+        <div class="section-split">
+          <h2>We build bots that think, workflows that move, and dashboards that tell the truth.</h2>
+          <p>
+            We focus on useful systems: fewer manual steps, clearer operations, faster replies,
+            and dashboards that show what matters.
+          </p>
+        </div>
+        <div class="service-grid">
+          <article>
+            <span>01</span>
+            <h3>Workflow Automation</h3>
+            <p>Forms, sheets, CRMs, email, approvals, reports, and notifications connected into one smooth flow.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>WhatsApp Bots</h3>
+            <p>Lead capture, FAQs, booking flows, follow-ups, order updates, and support conversations.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Web Apps</h3>
+            <p>Internal tools and client portals for teams that need software shaped around their process.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Dashboards</h3>
+            <p>Clean operational dashboards for tracking customers, tasks, sales, support, and performance.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-kicker">Featured work</div>
+        <div class="section-split">
+          <h2>What we build for businesses like yours.</h2>
+          <p>Practical AI systems that save time, reduce manual work, and keep humans in control where it matters.</p>
+        </div>
+        <div class="project-list">
+          <article class="project-card">
+            <div>
+              <span>Transcription AI</span>
+              <h3>Flagged Word Transcription</h3>
             </div>
+            <p>Audio or meeting transcription that highlights flagged words, sensitive phrases, compliance terms, or priority keywords for review.</p>
+            <div class="tags"><span>Speech to text</span><span>Keyword flags</span><span>Review dashboard</span></div>
           </article>
-          <article class="project-card expandable">
-            <small><strong>[2025]</strong> - 02</small>
-            <h3>Flight Anomaly Detection System</h3>
-            <p class="accent">Explainable anomaly detection on live sensor streams</p>
-            <p>Detects anomalies in flight sensor data using AI models for prediction and risk analysis, designed with explainability for human-in-the-loop review.</p>
-            <ul>
-              <li>OK Real-time anomaly signals on sensor telemetry</li>
-              <li>OK Risk-scored events with rationale</li>
-              <li>OK Explainable insights for operator review</li>
-            </ul>
-            <div class="chips"><span>Python</span><span>Time-series ML</span><span>XAI</span><span>Streaming</span></div>
-            <div class="project-extra">
-              <p>Focus: live anomaly signals, explainable alerts, and human-in-the-loop review.</p>
-              <a href="#contact">build something similar</a>
+          <article class="project-card">
+            <div>
+              <span>Support Bot</span>
+              <h3>Chatbot With Real-Time Human Connection</h3>
             </div>
+            <p>A WhatsApp or website chatbot that answers routine questions and instantly hands over to a real person for complex issues.</p>
+            <div class="tags"><span>WhatsApp</span><span>Live handoff</span><span>CRM updates</span></div>
+          </article>
+          <article class="project-card">
+            <div>
+              <span>LLM System</span>
+              <h3>LLM Workflow Assistant</h3>
+            </div>
+            <p>Custom AI workflows that summarize requests, draft replies, classify leads, generate reports, and automate decisions with human approval.</p>
+            <div class="tags"><span>LLM</span><span>Automation</span><span>Human approval</span></div>
+          </article>
+          <article class="project-card">
+            <div>
+              <span>Knowledge AI</span>
+              <h3>RAG Knowledge Assistant</h3>
+            </div>
+            <p>A retrieval-based assistant that answers from your documents, FAQs, policies, product sheets, or internal knowledge base.</p>
+            <div class="tags"><span>RAG</span><span>Document search</span><span>Internal AI</span></div>
           </article>
         </div>
       </section>
 
-      <section id="skills" class="section">
-        <div class="section-head"><span>03</span><strong>/skills</strong><em>CAPABILITIES</em></div>
-        <h2 class="section-title">Skills & Expertise</h2>
-        <div class="three-grid">
-          <article><h3># AI & Machine Learning</h3><p>- Machine Learning Models</p><p>- Predictive Analytics</p><p>- Anomaly Detection</p><p>- Explainable AI (XAI)</p><p>- Multi-Agent Architectures</p><p>- Decision Systems</p></article>
-          <article><h3># Cloud & Infrastructure</h3><p>- AWS Integration</p><p>- Azure Integration</p><p>- Distributed Systems</p><p>- Real-time Data Pipelines</p></article>
-          <article><h3># Engineering</h3><p>- Python</p><p>- JavaScript</p><p>- API Development</p><p>- CLI Tools</p><p>- System Design</p></article>
+      <section id="process" class="section">
+        <div class="section-kicker">How we work</div>
+        <div class="process-panel">
+          <div>
+            <h2>How we build bots that actually work.</h2>
+            <p>We keep projects clear: understand the workflow, design the automation, ship a working build, then improve it with real usage.</p>
+          </div>
+          <ol class="steps">
+            <li><strong>Map</strong><span>Find the manual steps, tools, users, and bottlenecks.</span></li>
+            <li><strong>Build</strong><span>Create the bot, app, dashboard, integrations, and logic.</span></li>
+            <li><strong>Launch</strong><span>Test real scenarios, hand it over, and improve after feedback.</span></li>
+          </ol>
         </div>
       </section>
 
-      <section class="section tools-section">
-        <div class="section-head"><span>03.5</span><strong>/tools</strong><em>STACK</em></div>
-        <h2 class="section-title">Tools & Technologies</h2>
-        <div class="tools-grid">
-          <article>
-            <small>// languages</small>
-            <div class="tool-tags"><span data-tip="ML and automation">Python</span><span data-tip="Interactive web behavior">JavaScript</span><span data-tip="Data querying">SQL</span><span data-tip="Semantic structure">HTML</span><span data-tip="Responsive UI">CSS</span></div>
-          </article>
-          <article>
-            <small>// ai & data</small>
-            <div class="tool-tags"><span data-tip="Predictive systems">Machine Learning</span><span data-tip="Data analysis">Pandas</span><span data-tip="Numerical computing">NumPy</span><span data-tip="Model building">Scikit-learn</span><span data-tip="Explainability">XAI</span></div>
-          </article>
-          <article>
-            <small>// cloud</small>
-            <div class="tool-tags"><span data-tip="Cloud services">AWS</span><span data-tip="Cloud services">Azure</span><span data-tip="AWS automation">Boto3</span><span data-tip="Integrations">Cloud APIs</span><span data-tip="FinOps insight">Cost Analysis</span></div>
-          </article>
-          <article>
-            <small>// build tools</small>
-            <div class="tool-tags"><span data-tip="Version control">Git</span><span data-tip="Code hosting">GitHub</span><span data-tip="System integration">REST APIs</span><span data-tip="Product interfaces">Dashboards</span><span data-tip="Developer tools">CLI Tools</span></div>
-          </article>
-        </div>
-      </section>
-
-      <section id="education" class="section">
-        <div class="section-head"><span>04</span><strong>/education</strong><em>BACKGROUND</em></div>
-        <div class="two-grid">
-          <article class="panel"><small>// education</small><h3>B.E / B.Tech - Computer Science</h3><p class="accent">Chennai Institute of Technology</p><p>3rd Year - Chennai, India</p></article>
-          <article class="panel"><small>// certifications</small><div class="cert"><strong>Cisco Certification</strong><span>Cisco</span></div><div class="cert"><strong>AWS Certification</strong><span>Amazon Web Services</span></div></article>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head"><span>05</span><strong>/collaborations</strong><em>NETWORK</em></div>
-        <h2 class="section-title">Collaborations</h2>
-        <div class="collab-grid">
-          <article><small>01</small><h3>Academic Research</h3></article>
-          <article><small>02</small><h3>Open Source</h3></article>
-          <article><small>03</small><h3>AI Workshops</h3></article>
-          <article><small>04</small><h3>Student Hackathons</h3></article>
-          <article><small>05</small><h3>Cloud Labs</h3></article>
-          <article><small>06</small><h3>Campus R&D</h3></article>
-        </div>
-      </section>
-
-      <section class="section build-section">
-        <div class="section-head"><span>07</span><strong>/build-together</strong><em>COLLAB</em></div>
-        <div class="build-grid">
-          <div class="build-copy">
-            <p class="prompt">$ collaborate --impactful</p>
-            <h2 class="section-title">Let's Build Together</h2>
+      <section id="team" class="section team-section">
+        <div class="section-kicker">Founders</div>
+        <div class="team-grid">
+          <div>
+            <h2>Built by Hemashree and Savitha.</h2>
             <p>
-              I'm always excited to collaborate on meaningful tech projects, especially in areas like
-              AI, cloud, and intelligent systems.
-            </p>
-            <p>
-              If you have an idea, a project, or just want to build something impactful - let's connect
-              and make it happen.
+              We are automation engineers building BOTREE for startups, clinics, agencies, and client teams
+              that want premium systems without unnecessary complexity.
             </p>
           </div>
-          <div class="build-panels">
+          <div class="founder-cards">
             <article>
-              <small>// what I'm interested in</small>
-              <ul>
-                <li>Agentic AI and autonomous systems</li>
-                <li>Cloud cost optimization tools</li>
-                <li>Real-world ML applications</li>
-                <li>Dashboard and product-based projects</li>
-              </ul>
+              <span>Co-founder</span>
+              <h3>Hemashree</h3>
+              <p>Automation Engineer</p>
+              <a href="mailto:hemashree280307@gmail.com">hemashree280307@gmail.com</a>
             </article>
             <article>
-              <small>// open to</small>
-              <ul>
-                <li>Hackathons & team projects</li>
-                <li>Open-source contributions</li>
-                <li>Internships & learning opportunities</li>
-                <li>Building startup ideas from scratch</li>
-              </ul>
+              <span>Co-founder</span>
+              <h3>Savitha</h3>
+              <p>Automation Engineer</p>
+              <a href="mailto:savithar.cse2024@citchennai.net">savithar.cse2024@citchennai.net</a>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section">
-        <div class="section-head"><span>08</span><strong>/contact</strong><em>SAY HI</em></div>
-        <h2 class="section-title">Let's build something intelligent.</h2>
-        <p class="contact-intro"><span>&gt;</span> open to internships, research collaborations, and ambitious projects.</p>
-        <div class="contact-grid">
-          <div class="contact-cards">
-            <article><small>// direct line</small><a href="mailto:hemashree280307@gmail.com">hemashree280307@gmail.com</a><p>Chennai, India</p></article>
-            <article><small>// find me online</small><a href="https://www.linkedin.com/in/hemashree-sureshkumar-57623b32a/" target="_blank" rel="noreferrer">linkedin.com/in/hemashree-sureshkumar</a><a href="https://github.com/hema2007-wq" target="_blank" rel="noreferrer">github.com/hema2007-wq</a></article>
-            <article><small>// availability</small><p><i></i> Available for projects & research</p><p>Response time within 24 hours</p></article>
-          </div>
-          <form class="contact-form glass-panel" id="contact-form">
-            <small>// compose_message.sh</small>
-            <label><span>$ name</span><input name="name" placeholder="your name" required /></label>
-            <label><span>$ email</span><input name="email" type="email" placeholder="you@domain.com" required /></label>
-            <label><span>$ subject</span><input name="subject" placeholder="what's this about?" /></label>
-            <label><span>$ message</span><textarea name="message" rows="5" placeholder="tell me about your project..." required></textarea></label>
-            <div class="form-row"><p>press enter to send - esc to cancel</p><button class="ripple pulse-cta" type="submit">send message</button></div>
-          </form>
+      <section id="contact" class="contact-section">
+        <div>
+          <p class="section-kicker">Start with one workflow</p>
+          <h2>Tell us what you want to automate.</h2>
+          <p>Share the repetitive task, your current tools, and the result you want. We will suggest the simplest useful system.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="https://wa.me/918903292336" target="_blank" rel="noreferrer">WhatsApp BOTREE</a>
+          <a class="button secondary" href="mailto:hemashree280307@gmail.com,savithar.cse2024@citchennai.net">Email founders</a>
+          <a class="text-link" href="https://www.linkedin.com/in/hemashree-sureshkumar-57623b32a/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <span>(c) <span id="year"></span> hemashree - all systems nominal.</span>
-      <span><i></i> system.online</span>
+      <span>(c) <span id="year"></span> BOTREE Automation Studio</span>
+      <span>+91 8903292336</span>
     </footer>
 
-    <div class="toast" id="toast" role="status" aria-live="polite">Message queued - I'll reply within 24 hours.</div>
     <script src="script.js"></script>
   </body>
 </html>
